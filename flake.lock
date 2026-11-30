@@ -53,16 +53,16 @@
     "holochain": {
       "flake": false,
       "locked": {
-        "lastModified": 1795412300,
-        "narHash": "sha256-1gXBgBxqzSudTHmEEyoWv0R+fGORF2mRDoMI34lILe0=",
+        "lastModified": 1796018611,
+        "narHash": "sha256-RBDiMlNJt1ZFxgqMrdCzKSsMJ6+9CQJVCG6N6DPJPQk=",
         "owner": "holochain",
         "repo": "holochain",
-        "rev": "51fb7a23833625ab11ba8833fe902abfeb9a1ed4",
+        "rev": "d6e8485ad475cc14781c3e3235fe0c4e6ecdd87b",
         "type": "github"
       },
       "original": {
         "owner": "holochain",
-        "ref": "holochain-0.8.0-dev.16",
+        "ref": "holochain-0.8.0-dev.17",
         "repo": "holochain",
         "type": "github"
       }
@@ -87,16 +87,16 @@
     "lair-keystore": {
       "flake": false,
       "locked": {
-        "lastModified": 1777547201,
-        "narHash": "sha256-RNSFIYt3CfmPslvwySvPbPxdoeT6BWoLp0FMF3KabHM=",
+        "lastModified": 1795722762,
+        "narHash": "sha256-vgCSYTUkV4qPkhvXE6AUlsvMztEju3hH7QUI425oZR4=",
         "owner": "holochain",
         "repo": "lair",
-        "rev": "6807971847e4ce0a609aac6d28c405b1c037206d",
+        "rev": "8f3f46c43cdf5bb559cd3b6ffe03946dd49b3212",
         "type": "github"
       },
       "original": {
         "owner": "holochain",
-        "ref": "v0.7.1",
+        "ref": "v0.9.0",
         "repo": "lair",
         "type": "github"
       }
