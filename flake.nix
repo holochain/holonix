@@ -27,13 +27,13 @@
 
     # Holochain sources
     holochain = {
-      url = "github:holochain/holochain?ref=holochain-0.8.0-dev.16";
+      url = "github:holochain/holochain?ref=holochain-0.8.0-dev.17";
       flake = false;
     };
 
     # Lair keystore sources
     lair-keystore = {
-      url = "github:holochain/lair?ref=v0.7.1";
+      url = "github:holochain/lair?ref=v0.9.0";
       flake = false;
     };
 
