@@ -21,19 +21,19 @@
     };
 
     kitsune2 = {
-      url = "github:holochain/kitsune2?ref=v0.5.2";
+      url = "github:holochain/kitsune2?ref=v0.5.4";
       flake = false;
     };
 
     # Holochain sources
     holochain = {
-      url = "github:holochain/holochain?ref=holochain-0.7.1";
+      url = "github:holochain/holochain?ref=holochain-0.7.2-rc.0";
       flake = false;
     };
 
     # Lair keystore sources
     lair-keystore = {
-      url = "github:holochain/lair?ref=v0.7.1";
+      url = "github:holochain/lair?ref=v0.9.0";
       flake = false;
     };
 
