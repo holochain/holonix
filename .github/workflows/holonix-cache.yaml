@@ -44,7 +44,7 @@ jobs:
     runs-on: ${{ matrix.os }}
 
     steps:
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           install_url: https://releases.nixos.org/nix/nix-2.33.0/install
           extra_nix_config: |
@@ -108,7 +108,7 @@ jobs:
             platform: aarch64-darwin
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           install_url: https://releases.nixos.org/nix/nix-2.33.0/install
           extra_nix_config: |
