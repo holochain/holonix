@@ -53,16 +53,16 @@
     "holochain": {
       "flake": false,
       "locked": {
-        "lastModified": 1797250473,
-        "narHash": "sha256-0ZYfpGO09ueVVeDTFkMHMn+WAM68nSSJtIXVB4SA1WQ=",
+        "lastModified": 1797825266,
+        "narHash": "sha256-AyXqo3oFYlA1PUhS5llKss2+DZyE8/BLJgbqLFpoJjA=",
         "owner": "holochain",
         "repo": "holochain",
-        "rev": "f7daf6c8c0575256d23ad1d2b4df2256b13c2210",
+        "rev": "029ef4f18fa45ff83e902080bc05ffd980b418b4",
         "type": "github"
       },
       "original": {
         "owner": "holochain",
-        "ref": "holochain-0.8.0-dev.19",
+        "ref": "holochain-0.8.0-dev.20",
         "repo": "holochain",
         "type": "github"
       }
