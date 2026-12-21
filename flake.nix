@@ -27,7 +27,7 @@
 
     # Holochain sources
     holochain = {
-      url = "github:holochain/holochain?ref=holochain-0.7.3-rc.0";
+      url = "github:holochain/holochain?ref=holochain-0.7.3";
       flake = false;
     };
 
