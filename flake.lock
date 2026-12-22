@@ -36,16 +36,16 @@
     "hc-scaffold": {
       "flake": false,
       "locked": {
-        "lastModified": 1796387345,
-        "narHash": "sha256-iO/vGwW8q42veuJ73r+yN12RdNLvNvhCbq1O7xlFVoo=",
+        "lastModified": 1797943424,
+        "narHash": "sha256-fyFnIdvbir1ZzD6nRFW/GDojWEUGEbJWQh8oeNcPagE=",
         "owner": "holochain",
         "repo": "scaffolding",
-        "rev": "8d68dfd50d8eb62c41331f25a5611dcd657f6f0c",
+        "rev": "a700e38ee40029cd50d99821e06c5f2fbffa3b6f",
         "type": "github"
       },
       "original": {
         "owner": "holochain",
-        "ref": "v0.700.2",
+        "ref": "v0.700.3",
         "repo": "scaffolding",
         "type": "github"
       }
